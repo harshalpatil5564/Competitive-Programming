@@ -1,0 +1,8 @@
+// Problem: Merge Sorted Arrays
+// Platform: codechef
+// Language: unknown
+// Verdict: Accepted
+// URL: https://www.codechef.com/viewsolution/1402577400
+// Solved on: 2026-12-19T18:16:14.535Z
+
+// source not captured automatically - open the solution page and copy it manually
