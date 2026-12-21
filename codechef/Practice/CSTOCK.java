@@ -3,7 +3,7 @@
 // Language: Java​
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/1to2stars/LP1TO201/problems/CSTOCK?tab=statement
-// Solved on: 2026-12-21T16:07:40.937Z
+// Solved on: 2026-12-21T16:09:31.326Z
 
 3
 100 93 108 7
