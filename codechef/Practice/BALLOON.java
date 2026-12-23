@@ -3,7 +3,7 @@
 // Language: Java​
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/1to2stars/LP1TO202/problems/BALLOON
-// Solved on: 2026-12-23T11:02:07.911Z
+// Solved on: 2026-12-23T11:02:25.785Z
 
 3
 7
