@@ -3,6 +3,6 @@
 // Language: unknown
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/python/PPY03/problems/PYPRACMCQ9
-// Solved on: 2026-12-28T16:35:16.830Z
+// Solved on: 2026-12-28T16:35:22.842Z
 
 // source not captured automatically - copy it from the editor and use Manual Push
