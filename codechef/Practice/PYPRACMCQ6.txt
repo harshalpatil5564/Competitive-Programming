@@ -1,0 +1,9 @@
+// Problem: PYPRACMCQ6
+// Platform: codechef
+// Language: if (X >= 2*Y):
+    print("YES")
+// Verdict: Accepted
+// URL: https://www.codechef.com/practice/course/python/PPY03/problems/PYPRACMCQ6
+// Solved on: 2026-12-28T16:34:12.032Z
+
+// source not captured automatically - copy it from the editor and use Manual Push
