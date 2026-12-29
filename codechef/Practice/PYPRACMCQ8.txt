@@ -1,0 +1,8 @@
+// Problem: PYPRACMCQ8
+// Platform: codechef
+// Language: unknown
+// Verdict: Accepted
+// URL: https://www.codechef.com/practice/course/python/PPY04/problems/PYPRACMCQ8
+// Solved on: 2026-12-29T17:48:03.181Z
+
+// source not captured automatically - copy it from the editor and use Manual Push
